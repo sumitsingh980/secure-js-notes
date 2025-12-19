@@ -1,0 +1,59 @@
+This repository contains beginner-friendly notes and examples focused on
+**secure JavaScript coding practices**.  
+It is created for learning purposes with a **cybersecurity mindset**.
+
+---
+
+## 🎯 Purpose
+- Understand common security issues in JavaScript applications
+- Learn how insecure code can lead to vulnerabilities
+- Practice writing cleaner and safer JavaScript code
+
+---
+
+## 🛡️ Topics Covered
+
+### 1️⃣ Cross-Site Scripting (XSS)
+- What XSS is and why it is dangerous
+- Example of insecure user input handling
+- Basic prevention: input sanitization & escaping
+
+---
+
+### 2️⃣ Input Validation
+- Why validating user input is important
+- Client-side vs server-side validation
+- Simple JavaScript examples
+
+---
+
+### 3️⃣ Insecure Use of `eval()`
+- Why using `eval()` is risky
+- How attackers can abuse it
+- Safer alternatives
+
+---
+
+### 4️⃣ Authentication & Authorization (Basics)
+- Difference between authentication and authorization
+- Common beginner mistakes
+- Importance of strong checks
+
+---
+
+### 5️⃣ Secure Coding Mindset
+- Writing readable and maintainable code
+- Avoiding hard-coded secrets
+- Understanding errors instead of hiding them
+
+---
+
+## 🧪 Status
+🚧 This repository is a **learning project** and will be updated as I learn more
+about JavaScript and cybersecurity.
+
+---
+
+## 📌 Note
+This project is for **educational purposes only** and does not contain
+any malicious code or exploitation techniques.
